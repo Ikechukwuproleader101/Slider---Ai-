@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modern Sidebar Menu</title>
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 260px;
+      background: #111827;
+      color: #fff;
+      transition: width 0.3s ease;
+      overflow: hidden;
+    }
+
+    .sidebar.collapsed {
+      width: 80px;
+    }
+
+    /* Header */
+    .sidebar-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px;
+    }
+
+    .logo {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .sidebar.collapsed .logo {
+      display: none;
+    }
+
+    .toggle-btn {
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    /* Menu */
+    .menu {
+      list-style: none;
+      margin-top: 20px;
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: center;
+      padding: 14px 20px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .menu-item i {
+      font-size: 1.2rem;
+      min-width: 40px;
+      text-align: center;
+    }
+
+    .menu-item .text {
+      white-space: nowrap;
+    }
+
+    .sidebar.collapsed .menu-item .text {
+      display: none;
+    }
+
+    .menu-item:hover {
+      background: #1f2933;
+    }
+
+    .menu-item.active {
+      background: #2563eb;
+    }
+
+    /* Optional content placeholder */
+    .content {
+      margin-left: 260px;
+      padding: 40px;
+      transition: margin-left 0.3s ease;
+    }
+
+    .sidebar.collapsed ~ .content {
+      margin-left: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <span class="logo">MyApp</span>
+      <button class="toggle-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <ul class="menu">
+      <li class="menu-item active">
+        <i class="fas fa-home"></i>
+        <span class="text">Dashboard</span>
+      </li>
+
+      <li class="menu-item">
+        <i class="fas fa-user"></i>
+        <span class="text">Profile</span>
+      </li>
+
+      <li class="menu-item">
+        <i class="fas fa-chart-line"></i>
+        <span class="text">Analytics</span>
+      </li>
+
+      <li class="menu-item">
+        <i class="fas fa-folder"></i>
+        <span class="text">Projects</span>
+      </li>
+
+      <li class="menu-item">
+        <i class="fas fa-cog"></i>
+        <span class="text">Settings</span>
+      </li>
+
+      <li class="menu-item">
+        <i class="fas fa-sign-out-alt"></i>
+        <span class="text">Logout</span>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- Dummy Content Area -->
+  <main class="content">
+    <h1>Sidebar Demo</h1>
+    <p>
+      Click the menu icon to collapse or expand the sidebar.
+      This layout is perfect for dashboards and feature-rich web apps.
+    </p>
+  </main>
+
+  <!-- JavaScript -->
+  <script>
+    const sidebar = document.querySelector(".sidebar");
+    const toggleBtn = document.querySelector(".toggle-btn");
+
+    toggleBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("collapsed");
+    });
+  </script>
+
+</body>
+</html>

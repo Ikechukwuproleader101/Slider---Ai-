@@ -1,0 +1,298 @@
+/* :root {
+  --bg-app: #F3F4F6;
+  --bg-panel: #FFFFFF;
+  --border-color: #E5E7EB;
+
+  --text-primary:#000000;
+  --text-secondary: ;
+  
+  --button-primary:rgb(56, 5, 56);
+  --button-secodary:rgb(169, 28, 182);
+
+  --icon-primary:rgb(255, 217, 0);
+  --accent:var(--text-secondary); */
+/* }
+body{
+
+  /* aspect-ratio: 16px , 9px; */
+body{
+  position: relative;
+  flex-direction: row;
+  overflow: hidden;
+}
+
+header{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap-reverse;
+  margin-left: -8px;
+  width: 1240px;
+  height: 10vh;
+  background-color:greenyellow;
+  border: none;
+  align-self: center;
+  align-content: center;
+  justify-content: center;
+  position: absolute;
+  top: -8px;
+  box-shadow: 0 1px  7px  black;
+  z-index: 100;
+}
+
+header ul{
+  display: flexbox;
+  flex-direction: column;
+  justify-self: center;
+  align-items: center;
+  list-style:none;
+  gap:5%;
+}
+
+
+
+.file_name{
+  position: relative;
+  top: 15px;
+  border: solid, 1.3px;
+  border-color: rgb(6, 56, 6);
+  border-radius: 50px;
+  height: 4vh;
+  width: 20%;
+  background-color: transparent;
+  justify-self: center;
+  
+}
+#file_dropdown{
+  background-color: white;
+  box-shadow: 0 1px  2px  black;
+  position:absolute;
+  left:-8px;
+  text-justify: newspaper;
+  text-transform: capitalize;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  top: 57px;
+  border-radius: 3px;
+  width: 180px;
+  height: vh;
+  border: none;
+  overflow: scroll;
+  flex-direction: row;
+  display:none;
+  scroll-behavior: smooth;
+  scrollbar-width: 1px;
+  scrollbar-color: green;
+  scrollbar-face-color: #35ec35;
+  z-index: 50;
+}
+
+#file_dropdown.show{
+  display: block;
+} 
+
+#file_btn{
+  position: relative;
+  top: 45px;
+  left: -50px;
+  width: 10%;
+  height: 7vh;
+  background-color: transparent;
+  border: none;
+  user-select: none;
+}
+
+.file_btn img{
+  position: relative;
+  top: -1px;
+  width: 35%;
+}
+.file_btn :hover{
+  background-color:rgb(133, 219, 5);
+  color: #0daa0d;
+  transition: 0.6s;
+  cursor:pointer;
+  -ms-progress-appearance: ring;
+  border-radius: 3px;
+  transform: translateY(-1px);
+}
+
+.file_dropdown option{
+  margin-left: 10px;
+  line-height: 30px;
+  font-size: small;
+  height: 4vh;
+  margin-top: 5px;
+  border: none;
+  cursor: pointer;
+  overflow: scroll ,1px;
+  
+}
+.file_dropdown option:hover{
+  background-color: #35ec35;
+  border-radius: 4px;
+  width: 160px;
+}
+
+
+
+header img{
+  position: relative;
+  top: 5px;
+  right: 25px;
+  bottom: 2px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  width: 20%;
+  background-image: var(--bg-app);
+  background-color: transparent;
+}
+
+
+header .button1{
+  position:relative;
+  top: -25px;  
+  background-color:lime;
+  border:none;
+  border-radius: 50px;
+  width: 10%;
+  height: 6vh;
+  margin-left:1050px;
+  cursor: pointer;
+  box-shadow: 0 0.5px 1px rgb(1, 1, 2);
+  transition: transform 0.25s ease , box-shadow 0.25s ease;
+  user-select: none;
+
+}
+.button1 h5{
+  position:relative;
+  bottom: 33px;
+  right: 30px;
+  margin-left: 70px;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight:normal;
+}
+
+
+
+header .button1:hover{
+  background-color:#35ec35 ;
+  transform: translateY(-1px);
+  box-shadow:  0 1px 5px rgb(1, 1, 2);
+  border: none;
+}
+
+.main_screen{
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  top: 35px;
+}
+.slides{
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  top: -12px;
+  left: -25px;
+  height: 120vh;
+  background-color:rgb(165, 154, 154);
+  border:1px , solid;
+  width: 19%;
+  z-index: 1;
+  border: none;
+}
+@keyframes spining{
+  from{
+    transform: rotate(0deg);
+    
+  }
+  to{
+    transform: rotate(360deg);
+  }
+}
+.button2{
+  animation: spining 3s linear infinite ;
+  box-shadow: 0 0 12px rgba(93, 233, 0, 0.6);
+  cursor: pointer;
+}
+
+
+#sideMenu{
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  width: 40%;
+  top: 35px;
+  height:80vh;
+  border: none;
+  background-color: rgb(250, 249, 249);
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 1px , 2px, 3px , black ;
+}
+
+.icon{
+  
+  display: block;
+  flex-direction: column;
+  position: relative;
+  top: 60px;
+  border: none;
+  line-height: 55px;
+}
+.icon button{
+  position: relative;
+  left:25px;
+  background-color: #ffffff;
+  width: 50%;
+  height: 7.4vh;
+  border-radius: 60px;
+  border: none;
+  box-shadow:  0 1px 3px rgb(1, 1, 2);
+  
+}
+.icon button:hover{
+  background-color: rgb(125, 233, 37);
+  color: white;
+  transition:1s;
+}
+.icon button img{
+  line-height: 120px;
+  width: 50%;
+}
+.icon button img :hover{
+  color: #35ec;
+}
+/* This is an auxilary for the animation 
+of the  spining icon.*/
+.icon.button2{
+  box-shadow:  0 0 12px rgba(93, 233, 0, 0.6) ;
+}
+.blank_canvas{
+  position:sticky;
+  height: 70vh;
+  width: 60%;
+  background-color:antiquewhite;
+  border: solid;
+  border-color: rgb(2, 143, 2);
+  border-radius: 4px;
+  justify-self: center;
+  margin-top: 100px;
+  align-content: center;
+  overflow: hidden;
+  z-index: 20;
+}
+.canvas{
+  position: relative;
+  background-color: white;
+  width: 99%;
+  height: 69vh;
+  justify-self: center;
+  border: solid, 1px;
+  border-radius: 3px;
+  border-color: #35ec35;
+  z-index: 25;
+}
+.canvas h4{
+  justify-self: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: normal;
+  margin-top: 100px;
+}
